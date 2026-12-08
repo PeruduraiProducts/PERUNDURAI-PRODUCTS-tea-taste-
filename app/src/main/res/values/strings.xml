@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">TeaCaddy</string>
+    <string name="nav_pantry">Pantry</string>
+    <string name="nav_brew_guide">Brew Guide</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="notification_channel_name">Low Tea Stock Alerts</string>
+    <string name="notification_channel_description">Notifies when a tea leaf variety drops below its minimum threshold</string>
+    <string name="empty_pantry_title">Your tea caddy is empty</string>
+    <string name="empty_pantry_subtitle">Add loose-leaf teas to track remaining grams, set low-stock alerts, and get tailored brewing temperatures.</string>
+    <string name="action_add_tea">Add Tea</string>
+    <string name="action_load_starter">Load 5 Starter Teas</string>
+    <string name="cd_hero_banner">Ceramic tea caddy with loose tea leaves and cast-iron teapot</string>
+    <string name="cd_empty_caddy">Open stoneware tea tin and bamboo scoop</string>
+</resources>

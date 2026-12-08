@@ -1,0 +1,6 @@
+{
+  "name": "TeaCaddy",
+  "description": "Manage your loose-leaf tea inventory, track remaining grams, and get tailored brewing temperatures, steep times, and brew timers for every tea variety.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
